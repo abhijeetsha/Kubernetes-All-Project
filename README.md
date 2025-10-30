@@ -1,2 +1,2 @@
-# Kubernetes-All-Basic Command
+# Kubernetes-All-Basic-Command
 Kubernetes basic command and Project
